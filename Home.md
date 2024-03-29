@@ -36,5 +36,24 @@ La medida concreta para esto es desarrollar un documento donde se explique cómo
 Como explicamos anteriormente no tenemos muy claro cual serán los roles de cada persona del equipo, algo que nos retrasará bastante si no definimos que hará cada uno al corto plazo. 
 La medida concreta será realizar una reunión informativa para ponernos de acuerdo sobre qué hará cada integrante del equipo en función de sus capacidades.
 
-##Riesgos Identificados
-asa
+## Riesgos Identificados
+1. No completar historias de usuario.
+> Impacto: Alto.
+
+> Probabilidad de ocurrencia: Alta.
+
+> Mitigación: Activa y no mitigada.
+
+2. Despliegue en producción.
+> Impacto: Alto.
+
+> Probabilidad de ocurrencia: Baja.
+
+> Mitigación: No Activa.
+
+3. Problemas de conexión a Base de datos.
+> Impacto: Alto.
+
+> Probabilidad de ocurrencia: Baja.
+
+> Mitigación: Activa y no mitigada.
