@@ -25,3 +25,5 @@ Como grupo consideramos que aún no entendemos de manera clara que realiza cada 
 Como explicamos anteriormente, debemos implementar la edición de horas médicas, una vez completado ese punto podremos avanzar al siguiente Alpha.
 
 [Semat Grupo 3](https://github.com/SebaArrieta/INF225P200G3/files/14808671/Semat.Hito.1_organized.pdf)
+
+## Alphas prioritarios
