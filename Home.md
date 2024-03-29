@@ -1,7 +1,7 @@
 # Retrospectiva: 
 ***
 ## Autoevaluación del proyecto:
-Como grupo evaluamos el proyecto con el fin de conocer el estado de este basado en SEMAT, con lo cual definimos el esado de cada Alpha.
+Como grupo evaluamos el proyecto con el fin de conocer el estado de este basado en SEMAT, con lo cual definimos el estado de cada Alpha.
 
 * StakeHolder: 5/6
 Definimos como grupo que el sistema cumple con Satisfacer el lanzamiento ya que cumple con la mayoría de lo solicitado por los stakeholders, se han realizado cambios respecto a las retroalimentaciones que brindó, pero aun el sistema no está en uso por lo que no podemos avanzar en este Alpha 
