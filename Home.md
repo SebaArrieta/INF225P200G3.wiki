@@ -13,6 +13,7 @@ En este caso definimos que el proyecto se encuentra en un estado Viable debido a
 El estado de Alpha en este caso es de Usable, aun no contamos con la documentación para el usuario por lo que queda pendiente a mejorar a futuro.
 
 * Work: 3/6
+
 Actualmente el estado del Alpha es de Iniciado, Esto dado que en el estado actual del sistema no tenemos todos los riesgos bajo control.
 
 * Way of work: 3/6
@@ -22,3 +23,5 @@ Como grupo consideramos que aún no entendemos de manera clara que realiza cada 
 
 * Requirements: 5/6
 Como explicamos anteriormente, debemos implementar la edición de horas médicas, una vez completado ese punto podremos avanzar al siguiente Alpha.
+
+[Semat Grupo 3](https://github.com/SebaArrieta/INF225P200G3/files/14808671/Semat.Hito.1_organized.pdf)
