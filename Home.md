@@ -27,3 +27,14 @@ Como explicamos anteriormente, debemos implementar la edición de horas médicas
 [Semat Grupo 3](https://github.com/SebaArrieta/INF225P200G3/files/14808671/Semat.Hito.1_organized.pdf)
 
 ## Alphas prioritarios
+![Alphas Prioritarios](https://github.com/SebaArrieta/INF225P200G3/assets/163443547/5c7a0417-df6c-4d4f-83c7-aa1517cb898b)
+
+1. Software System (Ready)
+Principalmente porque el hecho de contar con la documentación para el usuario nos permitirá a nosotros como grupo comprender de una manera más cercana el funcionamiento completo del sistema.
+La medida concreta para esto es desarrollar un documento donde se explique cómo se utiliza el sistema con imágenes de apoyo.
+2. Team (Formed)
+Como explicamos anteriormente no tenemos muy claro cual serán los roles de cada persona del equipo, algo que nos retrasará bastante si no definimos que hará cada uno al corto plazo. 
+La medida concreta será realizar una reunión informativa para ponernos de acuerdo sobre qué hará cada integrante del equipo en función de sus capacidades.
+
+##Riesgos Identificados
+asa
