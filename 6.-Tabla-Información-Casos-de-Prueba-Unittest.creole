@@ -1,3 +1,3 @@
-| N° |   INPUTS   |   SALIDAS ESPERADAS   |   CONTEXTO DE EJECUCIÓN   |
-|  1 |            |                       |                           |
-|  2 |            |                       |                           |
+| N° |   INPUTS                        |   SALIDAS ESPERADAS   |   CONTEXTO DE EJECUCIÓN   |
+|  1 |'id': '6625b40078ccd1c959709ff2' |   Objeto solicitado con la información de la hora correspondiente al id   | Comprobar que la búsqueda de una hora solicitada por el usuario según el id ingresado retorne los datos correctos.                          |
+|  2 | 'id': ''                                |  "Error obteniendo la hora"|  Verificar que el servidor retorne un mensaje de error cuando se ingresa un id invalido                         |
