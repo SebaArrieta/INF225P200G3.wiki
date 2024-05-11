@@ -1,0 +1,3 @@
+| N° |   INPUTS   |   SALIDAS ESPERADAS   |   CONTEXTO DE EJECUCIÓN   |
+|  1 |            |                       |                           |
+|  2 |            |                       |                           |
