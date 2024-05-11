@@ -1,3 +1,5 @@
 | N° |   INPUTS                        |   SALIDAS ESPERADAS   |   CONTEXTO DE EJECUCIÓN   |
 |  1 |'id': '6625b40078ccd1c959709ff2' |   Objeto solicitado con la información de la hora correspondiente al id   | Comprobar que la búsqueda de una hora solicitada por el usuario según el id ingresado retorne los datos correctos.                          |
 |  2 | 'id': ''                                |  "Error obteniendo la hora"|  Verificar que el servidor retorne un mensaje de error cuando se ingresa un id invalido                         |
+|  3 | 'tipo': '', 'rango': ''      |  valores de las estadísticas de todos los tipos están en 0|  cuando no se especifica algún tipo o rango el servidor debe retornar los valores de las estadísticas de los tipos con un valor 0 en cada uno|
+|  4 | 'tipo': 'Año', 'rango': '2024'      |  valores de las estadísticas del año especificado de todos los tipos| Comprobar el correcto funcionamiento de la obtención de las estadísticas según el año ingresado|
